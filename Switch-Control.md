@@ -28,4 +28,13 @@ Voor de html heb ik niet veel nodig gelukkig. Alleen een ```checkbox``` en een `
 </div>
 ```
 
+### Zero State
+Als je nog niks hebt gedaan dan zie je dit:
+![image](https://github.com/Einanas/S9-progressive-enhancement/assets/144671961/17b55633-77bb-4a87-afb8-d2f52c209867)
+
+### Active State'
+Als je op de switch knopjes drukt dan zie je dit:
+![image](https://github.com/Einanas/S9-progressive-enhancement/assets/144671961/2a4e6085-d0ed-446f-b1ec-eb0c9f466aa9)
+
+
 # Testen 🧪 
