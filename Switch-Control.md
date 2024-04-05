@@ -11,8 +11,11 @@ Switch control geeft gebruikers mogelijkheden om een interactie te gebruiken voo
 
 # Schets 🎨 
 ### Interactie schets:
+![IMG_20240405_101049_hdr~2](https://github.com/Einanas/S9-progressive-enhancement/assets/144671961/fecfdde4-84ee-435e-8614-6fe22a75e203)
 
 ### Breakdown Schets:
+![IMG_20240405_101049_hdr~3](https://github.com/Einanas/S9-progressive-enhancement/assets/144671961/6c38f3f6-ccca-497b-890f-e9cca838bbd8)
+
 
 # Bouwen 👩‍💻 
 HTML
@@ -30,10 +33,12 @@ Voor de html heb ik niet veel nodig gelukkig. Alleen een ```checkbox``` en een `
 
 ### Zero State
 Als je nog niks hebt gedaan dan zie je dit:
+
 ![image](https://github.com/Einanas/S9-progressive-enhancement/assets/144671961/17b55633-77bb-4a87-afb8-d2f52c209867)
 
-### Active State'
+### Active State
 Als je op de switch knopjes drukt dan zie je dit:
+
 ![image](https://github.com/Einanas/S9-progressive-enhancement/assets/144671961/2a4e6085-d0ed-446f-b1ec-eb0c9f466aa9)
 
 
