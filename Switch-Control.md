@@ -38,3 +38,7 @@ Als je op de switch knopjes drukt dan zie je dit:
 
 
 # Testen 🧪 
+```<input>```
+![image](https://github.com/Einanas/S9-progressive-enhancement/assets/144671961/cff4420d-6c77-4116-a409-8fa7b790a858)
+```<label>```
+![image](https://github.com/Einanas/S9-progressive-enhancement/assets/144671961/be5c57fc-19c0-4265-ad7e-1a23470514cf)
